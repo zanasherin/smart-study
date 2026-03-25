@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Smart Study Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Smart Study Tracker</h1><hr><br>
+
+<h2>Add Study Task</h2>
+
+<input type="text" id="subject" placeholder="Subject">
+<input type="text" id="topic" placeholder="Topic">
+<input type="date" id="deadline">
+
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+
+<h2>Your Tasks</h2>
+
+<ul id="taskList"></ul>
+
+<h3 id="progressText">Progress: 0/0</h3>
+
+<div class="progress-bar">
+<div id="progressFill"></div>
+</div>
+
+<h2>Study Timer</h2>
+
+<input type="number" id="minutes" placeholder="Enter Minutes">
+
+<br><br>
+
+<h3 id="time">00:00</h3>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="pauseTimer()">Pause</button>
+<button onclick="resetTimer()">Reset</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
